@@ -1,0 +1,126 @@
+.painel-detalhes {
+  background-color: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.painel-detalhes.placeholder {
+  text-align: center;
+  padding: 40px;
+  border: 2px dashed #cbd5e0;
+  color: #718096;
+}
+
+.painel-header {
+  position: relative;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.painel-header h2 {
+  margin: 0;
+  font-size: 1.25rem;
+  color: #2d3748;
+}
+
+.painel-header .placa {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #1a202c;
+  line-height: 1.1;
+  margin-top: 4px;
+}
+
+.close-btn {
+  position: absolute;
+  top: -12px;
+  right: -12px;
+  background: #edf2f7;
+  border: none;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  font-size: 1.2rem;
+  color: #4a5568;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 16px 20px;
+    align-items: center;
+    margin: 24px 0;
+    font-size: 1rem;
+}
+
+.info-grid strong {
+  color: #4a5568;
+}
+
+.action-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    border-top: 1px solid #e2e8f0;
+    padding-top: 24px;
+    margin-top: 24px;
+}
+
+.action-buttons button {
+    padding: 14px;
+    border-radius: 8px;
+    border: none;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-pagamento { background-color: #38a169; color: white; }
+.btn-pagamento:hover { background-color: #2f855a; }
+
+.btn-saida { background-color: #e53e3e; color: white; }
+.btn-saida:hover { background-color: #c53030; }
+
+/* Adicione isso ao final de PainelDetalhes.css */
+
+.btn-pagamento-confirmar {
+  padding: 14px;
+  border-radius: 8px;
+  border: none;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  background-color: #dd6b20; /* Laranja para "atenção/confirmação" */
+  color: white;
+  transition: background-color 0.2s;
+}
+
+.btn-pagamento-confirmar:hover {
+  background-color: #c05621;
+}
+
+.error-message, .status-message-pago {
+  text-align: center;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.error-message {
+  color: #e53e3e; /* Vermelho */
+}
+
+.status-message-pago {
+  color: #38a169; /* Verde */
+}
+
+.separator {
+  border: none;
+  border-top: 1px solid #e2e8f0;
+  margin: 16px 0;
+}

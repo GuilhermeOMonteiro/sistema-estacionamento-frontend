@@ -1,0 +1,6 @@
+.sidebar { width: 250px; background: #2d3748; color: white; flex-shrink: 0; }
+.sidebar nav ul { list-style: none; padding: 0; margin: 0; }
+.sidebar nav ul li a { display: flex; align-items: center; gap: 15px; padding: 15px 20px; color: #a0aec0; text-decoration: none; font-weight: 500; border-left: 3px solid transparent; }
+.sidebar nav ul li a:hover { background: #4a5568; color: white; }
+/* Estilo especial para o link ativo! */
+.sidebar nav ul li a.active { color: white; border-left-color: #3182ce; background: #2c5282; }

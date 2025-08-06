@@ -1,0 +1,80 @@
+/* Arquivo: src/pages/AdminPage.css */
+/* Dentro de AdminPage.css */
+.logs-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.logs-filters {
+  display: flex;
+  gap: 15px;
+}
+
+.logs-filters input,
+.logs-filters select {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+.admin-page-wrapper {
+  padding: 40px;
+}
+.admin-page-wrapper section {
+  margin-top: 40px;
+}
+.logs-container table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background-color: white;
+}
+.logs-container th, .logs-container td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: left;
+}
+.logs-container th {
+  background-color: #f7fafc;
+}
+.log-level-badge {
+  padding: 4px 8px;
+  border-radius: 4px;
+  color: white;
+  font-weight: bold;
+  font-size: 0.8em;
+}
+.log-level-info .log-level-badge { background-color: #3182ce; }
+.log-level-aviso .log-level-badge { background-color: #dd6b20; }
+.log-level-erro .log-level-badge { background-color: #e53e3e; }
+
+.grafico-container {
+  background-color: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -1px rgba(0,0,0,0.06);
+} 
+
+.graficos-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Duas colunas de tamanho igual */
+    gap: 24px;
+    margin-top: 40px;
+}
+.pernoite-alerta {
+    background-color: #fff0f0;
+    border: 2px solid #e53e3e;
+    border-radius: 8px;
+}
+.pernoite-alerta .kpi-value {
+    color: #e53e3e;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}

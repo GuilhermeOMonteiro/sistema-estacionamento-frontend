@@ -1,0 +1,3 @@
+.seletor-container { display: flex; gap: 10px; margin-bottom: 20px; }
+.seletor-container button { padding: 8px 16px; border: 1px solid #ccc; background: white; cursor: pointer; border-radius: 6px; }
+/* Adicione um estilo para o botão ativo */

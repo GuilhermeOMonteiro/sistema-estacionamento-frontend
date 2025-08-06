@@ -1,0 +1,58 @@
+.card-veiculo {
+  background-color: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+  text-align: center;
+  overflow: hidden; /* Garante que os cantos arredondados do header sejam mantidos */
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.card-veiculo:hover {
+  transform: translateY(-4px); /* Efeito de elevação sutil */
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.card-veiculo.selected {
+  border: 2px solid #3182ce; /* Azul mais elegante */
+  box-shadow: 0 0 0 3px rgba(66, 153, 225, 0.4); /* Anel de foco */
+}
+
+.card-header {
+  background-color: #2d3748;
+  color: white;
+  padding: 16px;
+  font-size: 1.5rem;
+}
+
+.card-body {
+  padding: 24px;
+}
+
+.timer-label {
+  font-size: 0.9rem;
+  color: #718096;
+  margin-bottom: 4px;
+}
+
+.timer {
+  font-size: 2.25rem; /* Maior e mais impactante */
+  font-weight: 700;
+  color: #2d3748;
+  margin-top: 0;
+  line-height: 1.2;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 9999px; /* Formato de pílula */
+  color: white;
+  font-size: 0.8rem;
+  font-weight: bold;
+  margin-top: 16px;
+}
+
+.status-badge.estacionado { background-color: #3182ce; }
+.status-badge.pago { background-color: #38a169; }

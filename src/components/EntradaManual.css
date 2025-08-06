@@ -1,0 +1,44 @@
+/* Arquivo: src/components/EntradaManual.css */
+
+.entrada-manual-form {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.entrada-manual-input {
+  flex-grow: 1; /* Ocupa o espaço disponível */
+  padding: 12px 16px;
+  font-size: 1rem;
+  text-transform: uppercase;
+  border-radius: 8px;
+  border: 1px solid #cbd5e0;
+  box-sizing: border-box;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.entrada-manual-input::placeholder {
+    text-transform: none;
+}
+
+.entrada-manual-input:focus {
+  outline: none;
+  border-color: #3182ce;
+  box-shadow: 0 0 0 3px rgba(66, 153, 225, 0.4);
+}
+
+.entrada-manual-button {
+  flex-shrink: 0; /* Não encolhe */
+  padding: 12px 20px;
+  background-color: #3182ce;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.entrada-manual-button:hover {
+  background-color: #2b6cb0;
+}

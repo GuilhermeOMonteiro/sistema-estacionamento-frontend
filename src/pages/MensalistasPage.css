@@ -1,0 +1,12 @@
+/* Arquivo: src/pages/MensalistasPage.css */
+.mensalistas-wrapper { padding: 40px; }
+.mensalistas-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+.btn-add { background: #38a169; color: white; padding: 10px 20px; border-radius: 6px; border: none; font-weight: bold; cursor: pointer; }
+.mensalistas-table { width: 100%; border-collapse: collapse; background: white; }
+.mensalistas-table th, .mensalistas-table td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+.mensalistas-table th { background-color: #f7fafc; }
+.status-pagamento { padding: 4px 8px; border-radius: 4px; color: white; font-weight: bold; font-size: 0.8em; }
+.status-pagamento.adimplente { background-color: #38a169; }
+.status-pagamento.inadimplente { background-color: #e53e3e; }
+.btn-action { padding: 6px 12px; border-radius: 4px; border: none; cursor: pointer; color: white; }
+.btn-edit { background-color: #3182ce; }
